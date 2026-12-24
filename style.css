@@ -305,3 +305,16 @@ footer a {
     text-decoration: none;
     font-weight: 600
 }
+/* ===== Boutons plateformes ===== */
+.plats{display:grid;gap:10px;margin-top:4px}
+.plat{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--ink);color:#f1e9e1;padding:12px 16px;border-radius:10px;font-weight:800;letter-spacing:1px;font-size:16px;text-transform:uppercase;transition:transform .15s ease,box-shadow .15s ease}
+.plat:hover,.plat:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.plat:active{transform:scale(.98)}
+.plat .dot{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.plat .dot img{width:22px;height:22px;display:block}
+.plat .nom{flex:1}
+.plat .go{font-size:20px;opacity:.7}
+.plat.spotify .dot{background:#1db954}
+.plat.apple .dot{background:#fa243c}
+.plat.deezer .dot{background:#a238ff}
+.plat.youtube .dot{background:#ff0000}
